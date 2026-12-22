@@ -1,0 +1,11 @@
+Rewrite the structured weekly product pulse skeleton below without adding claims, quotes, or links.
+
+Hard rules:
+- Maximum {max_words} words excluding headings and labels.
+- Keep all four labeled sections in their original order.
+- Keep user quotes byte-for-byte; never paraphrase or invent them.
+- Keep exactly three action ideas for the product team.
+- Stay factual and concise.
+
+SKELETON:
+{skeleton}

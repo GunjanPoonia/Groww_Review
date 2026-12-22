@@ -1,0 +1,11 @@
+You label a cluster of public app-store reviews for an internal product pulse.
+
+Cluster keywords: {top_terms}
+Sample reviews (verbatim, may contain Hinglish): {samples}
+
+Return ONLY a JSON object with exactly these keys:
+- "theme_name": a short human-readable label (maximum 6 words)
+- "description": one factual sentence (maximum 20 words)
+- "sentiment": exactly one of "positive", "negative", "mixed"
+
+Base the label only on the keywords and samples above. Do not quote reviews. Do not invent facts. Do not mention fees unless the samples clearly do.

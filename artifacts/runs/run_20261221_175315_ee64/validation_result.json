@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-21T18:00:53.802706+00:00",
+  "doc_payload_keys": [
+    "date",
+    "explanation_bullets",
+    "identified_fee_issue",
+    "source_links",
+    "top_themes",
+    "weekly_pulse"
+  ],
+  "email_subject": "Weekly Product Pulse + Customer Clarification — 2026-12-21",
+  "errors": [],
+  "ok": true,
+  "preview_allowed": true,
+  "run_id": "run_20261221_175315_ee64",
+  "warnings": [
+    "source links unverified; flag set (IMP-06)"
+  ]
+}

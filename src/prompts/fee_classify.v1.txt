@@ -1,0 +1,10 @@
+You are classifying a recurring fee/charge confusion found in public app-store reviews.
+
+Detected candidate category: {key}
+Representative verbatim reviews: {samples}
+
+Return ONLY a JSON object with exactly these keys:
+- "key": the best matching category key (one of: brokerage, amc, hidden, exit_load, withdrawal, taxes)
+- "misunderstanding": one neutral, factual sentence (maximum 25 words) describing what users get wrong
+
+Do not quote reviews verbatim. Do not state rupee amounts. Do not invent charges or official policy. Do not add source URLs.

@@ -1,0 +1,6 @@
+# Runtime dependencies for the Vercel FastAPI deployment.
+# Precomputed runs mean the heavy local ML stack is NOT needed on Vercel.
+fastapi>=0.115
+pyyaml>=6.0
+requests>=2.31
+jsonschema>=4.21

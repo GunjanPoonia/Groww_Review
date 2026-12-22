@@ -1,0 +1,7 @@
+# Local CLI + test dependencies (install with: pip install -r requirements-dev.txt)
+-r requirements.txt
+scikit-learn>=1.4
+numpy>=1.26
+pytest>=8.0
+httpx>=0.27
+uvicorn>=0.30

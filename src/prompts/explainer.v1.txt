@@ -1,0 +1,11 @@
+Write a neutral, facts-only explanation of this fee confusion for customer support reuse.
+
+Fee issue: {issue}
+What users misunderstand: {misunderstanding}
+Verified facts (use only these): {facts}
+
+Rules:
+- Maximum 6 bullet points, each starting with "- ".
+- No marketing language, no blame, no promises, no speculation, no rupee amounts unless supplied in verified facts.
+- No source URLs — links are injected by the system from an official allowlist.
+- Output only the bullet list.

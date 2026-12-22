@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local env/secrets
+.env
+.env.*
+
+# Runtime outputs (ephemeral/local)
+store/
+artifacts/llm_cache/
+artifacts/phase1/
+artifacts/runs/run_test_*/
+artifacts/runs/run_a/
+artifacts/runs/run_b/
+artifacts/runs/**/approval_token.json
+
+# Vercel/local temp
+.vercel/

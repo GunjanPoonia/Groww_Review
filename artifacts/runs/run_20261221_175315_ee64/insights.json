@@ -1,0 +1,130 @@
+{
+  "fee_issue": {
+    "evidence_count": 155,
+    "example_quote_ids": [
+      "as_14927289618",
+      "gp_5e448fc9-c4fb-425f-9117-3016773c5dcb",
+      "gp_75bd36bb-49ee-4418-b839-2c71e27d8876",
+      "gp_8d745daa-0e18-4540-9267-d5992934a42a",
+      "gp_e9d878f1-cbfc-4218-b4ad-96b48450de44"
+    ],
+    "key": "brokerage",
+    "misunderstanding": "Users read 'no AMC / no hidden charges' as 'no brokerage', then see a per-order brokerage on both buy and sell (especially intraday).",
+    "name": "Brokerage",
+    "reason": "",
+    "status": "detected",
+    "theme_id": "t1"
+  },
+  "fee_tallies": {
+    "amc": 10,
+    "brokerage": 155,
+    "exit_load": 0,
+    "hidden": 15,
+    "taxes": 8,
+    "withdrawal": 3
+  },
+  "quotes": [
+    {
+      "date": "2026-11-26",
+      "rating": 1,
+      "review_id": "gp_12996fa6-b30e-4d2f-9ff7-1e713f941c12",
+      "source": "Google Play",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=12996fa6-b30e-4d2f-9ff7-1e713f941c12",
+      "text": "this is a fraud company. they recently wiped off 11.85 lakhs from an investor when she tried to withdraw the funds and refused to refund the amt from her portfolio. They lost the case in consumer court today 26th Nov. DO NOT INSTALL",
+      "theme": "Brokerage & charge clarity"
+    },
+    {
+      "date": "2026-11-05",
+      "rating": 1,
+      "review_id": "gp_0a3cd2c9-383a-4176-b303-72280826f77b",
+      "source": "Google Play",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=0a3cd2c9-383a-4176-b303-72280826f77b",
+      "text": "scammer every time I withdraw money they says money credited but in bank account it Didn't Received I have check bank Details they are correct I talk to bank also they says no transaction history to this merchant they are Doing scam I have lost my more than 70k also I have talk to groww customer service send them my bank statement but they are Doing nothing",
+      "theme": "Support responsiveness"
+    },
+    {
+      "date": "2026-12-02",
+      "rating": 1,
+      "review_id": "gp_5be873b4-84b1-4ffd-ad8e-8b8b773539c8",
+      "source": "Google Play",
+      "source_url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&reviewId=5be873b4-84b1-4ffd-ad8e-8b8b773539c8",
+      "text": "app is very good.. but brockrage charge is very very High",
+      "theme": "Trading & investing experience"
+    }
+  ],
+  "run_id": "run_20261221_175315_ee64",
+  "substantive_reviews": 3090,
+  "themes": [
+    {
+      "avg_rating": 4.84,
+      "description": "Reviews frequently mention best.",
+      "keywords": "best, best trading, trading, groww best, platform, best platform",
+      "negative_count": 5,
+      "review_count": 280,
+      "sentiment": "positive",
+      "share_pct": 9.06,
+      "theme_id": "t0",
+      "theme_name": "Trading & investing experience"
+    },
+    {
+      "avg_rating": 3.29,
+      "description": "Reviews frequently mention nice.",
+      "keywords": "nice, trading, charges, grow, user, like",
+      "negative_count": 625,
+      "review_count": 1651,
+      "sentiment": "negative",
+      "share_pct": 53.43,
+      "theme_id": "t1",
+      "theme_name": "Brokerage & charge clarity"
+    },
+    {
+      "avg_rating": 2.47,
+      "description": "Reviews frequently mention groww.",
+      "keywords": "groww, customer, money, support, service, customer support",
+      "negative_count": 329,
+      "review_count": 538,
+      "sentiment": "negative",
+      "share_pct": 17.41,
+      "theme_id": "t2",
+      "theme_name": "Support responsiveness"
+    },
+    {
+      "avg_rating": 4.85,
+      "description": "Reviews frequently mention easy.",
+      "keywords": "easy, easy use, use, understand, good easy, easy understand",
+      "negative_count": 1,
+      "review_count": 220,
+      "sentiment": "mixed",
+      "share_pct": 7.12,
+      "theme_id": "t3",
+      "theme_name": "App UX & product features"
+    },
+    {
+      "avg_rating": 4.7,
+      "description": "Reviews frequently mention good.",
+      "keywords": "good, nice, trading, good trading, application, good platform",
+      "negative_count": 15,
+      "review_count": 401,
+      "sentiment": "positive",
+      "share_pct": 12.98,
+      "theme_id": "t4",
+      "theme_name": "Trading & investing experience"
+    }
+  ],
+  "top_3": [
+    "Brokerage & charge clarity",
+    "Support responsiveness",
+    "Trading & investing experience"
+  ],
+  "total_reviews": 10606,
+  "window": {
+    "last7_reviews": 916,
+    "noise_reviews": 7516,
+    "observed_end": "2026-12-20",
+    "observed_start": "2026-09-28",
+    "substantive_reviews": 3090,
+    "total_reviews": 10606,
+    "window_end": "2026-12-20",
+    "window_start": "2026-09-27"
+  }
+}

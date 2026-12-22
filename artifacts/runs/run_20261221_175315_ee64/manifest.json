@@ -1,0 +1,20 @@
+{
+  "config_hash": "64a5f0b9301f7123",
+  "created_at": "2026-12-21T18:04:04.948830+00:00",
+  "model": "deterministic-local-v1",
+  "observed_end": "2026-12-20",
+  "observed_start": "2026-09-28",
+  "prompt_versions": {
+    "clustering": "v1",
+    "clustering_label": "v3",
+    "explainer": "v1",
+    "fee_classify": "v1",
+    "pulse": "v1"
+  },
+  "run_id": "run_20261221_175315_ee64",
+  "seed": 42,
+  "substantive_reviews": 3090,
+  "total_reviews": 10606,
+  "window_end": "2026-12-20",
+  "window_start": "2026-09-27"
+}

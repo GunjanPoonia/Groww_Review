@@ -1,0 +1,52 @@
+window_weeks: 12
+max_themes: 5
+top_n: 3
+quote_count: 3
+min_fee_evidence: 10
+max_pulse_words: 250
+max_explainer_bullets: 6
+source_links_count: 2
+seed: 42
+llm:
+  mode: local                 # local | hosted
+  model: "deterministic-local-v1"
+  temperature: 0.0
+  prompt_versions:
+    clustering: "v1"
+    clustering_label: "v3"
+    pulse: "v1"
+    explainer: "v1"
+    fee_classify: "v1"
+official_sources:
+  - https://groww.in/pricing
+  - https://groww.in/help
+  - https://groww.in/help/mutual-funds
+  - https://www.sebi.gov.in/
+  - https://www.nseindia.com/
+  - https://www.bseindia.com/
+fee_source_preference:
+  brokerage:
+    - https://groww.in/pricing
+    - https://www.sebi.gov.in/
+  amc:
+    - https://groww.in/help
+    - https://www.sebi.gov.in/
+  exit_load:
+    - https://groww.in/help/mutual-funds
+    - https://www.sebi.gov.in/
+fee_fact_library:              # human-verified, facts-only; refresh verified_on monthly
+  brokerage:
+    verified_on: "2026-12-21"
+    bullets:
+      - "Brokerage is the fee charged by the broker for executing an order."
+      - "For equity delivery and intraday orders, Groww lists a per-order brokerage in its published pricing schedule."
+      - "Brokerage may be applied on both the buy and the sell leg of a trade; check the order-level charge breakdown."
+      - "Statutory levies such as GST, STT and exchange/DP charges are separate from brokerage and appear in the transaction summary."
+      - "Users frequently report confusion because Groww advertises no annual maintenance charge, which is different from per-order brokerage."
+      - "If a deduction looks unexpected, review the order-wise charges in the app and verify against the official pricing page."
+source_verification:
+  mode: offline              # offline | online
+  timeout_seconds: 5
+approval:
+  token_ttl_seconds: 300
+  require_identity: true

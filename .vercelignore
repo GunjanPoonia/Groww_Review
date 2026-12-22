@@ -1,0 +1,10 @@
+store/
+tests/
+**/__pycache__/
+artifacts/llm_cache/
+artifacts/phase1/
+artifacts/runs/run_test_*/
+artifacts/runs/**/approval_token.json
+requirements-dev.txt
+groww_reviews.csv
+*.md
