@@ -12,7 +12,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import PlainTextResponse
+from fastapi.responses import HTMLResponse, PlainTextResponse
 from pydantic import BaseModel
 
 from src import paths
@@ -24,6 +24,7 @@ from src.paths import writable_path
 from src.phase1 import load_config
 from src.phase6 import run_phase6
 from src.ui.preview import render
+from src.ui.web import HTML
 
 CONFIG_PATH = "config.yaml"
 
@@ -116,8 +117,14 @@ def _gateway_for_commit(run_id: str, token: ApprovalToken) -> Gateway:
     return gateway
 
 
-@app.get("/", tags=["meta"])
-def root() -> dict:
+@app.get("/", tags=["meta"], response_class=HTMLResponse)
+def root() -> str:
+    """Human-readable dashboard for the precomputed run preview + approval gate."""
+    return HTML
+
+
+@app.get("/api/info", tags=["meta"])
+def api_info() -> dict:
     return {
         "service": "groww-review-pulse",
         "mode": "precomputed-runs",
