@@ -15,6 +15,7 @@ Thumbs.db
 # Local env/secrets
 .env
 .env.*
+!.env.example
 
 # Runtime outputs (ephemeral/local)
 store/
