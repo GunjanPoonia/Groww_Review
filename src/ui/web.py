@@ -331,9 +331,15 @@ var ACCENTS=[
 function renderPulse(text){
   var box=$('pulse');clear(box);
   var lines=String(text||'').split('\n');
-  var list=null,ol=null;
+  var list=null,ol=null,skipObservation=false;
   lines.forEach(function(line){
     var t=line.trim();
+    /* Key observation is shown in the highlighted callout below — don't repeat it. */
+    if(/^\*\*Key observation:\*\*$/.test(t)){skipObservation=true;list=null;ol=null;return;}
+    if(skipObservation){
+      if(/^\*\*[^*]+\*\*:?$/.test(t)||/^#{1,6}\s/.test(t))skipObservation=false;
+      else return;
+    }
     if(!t){list=null;ol=null;return;}
     if(/^#{1,6}\s/.test(t)){list=null;ol=null;box.appendChild(el('h5',null,t.replace(/^#{1,6}\s/,'')));return;}
     if(/^\*\*[^*]+\*\*:?$/.test(t)){list=null;ol=null;box.appendChild(el('div','sec-label',t.replace(/\*\*/g,'').replace(/:$/,'')));return;}
