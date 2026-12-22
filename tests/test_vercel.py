@@ -217,17 +217,19 @@ class VercelApiTests(unittest.TestCase):
         config = json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))
         fn = config["functions"]["app.py"]
         self.assertEqual(fn["maxDuration"], 60)
+        # Vercel rejects functions.*.excludeFiles longer than 256 chars;
+        # bundle exclusions live in .vercelignore instead.
+        self.assertLessEqual(len(fn.get("excludeFiles", "")), 256)
+        ignore = (ROOT / ".vercelignore").read_text(encoding="utf-8")
         for excluded in (
-            "tests/**",
-            "store/**",
-            "__pycache__",
+            "store/",
+            "tests/",
+            "__pycache__/",
             "groww_reviews.csv",
             "approval_token.json",
+            ".env.*",
         ):
-            self.assertIn(excluded, fn["excludeFiles"])
-        ignore = (ROOT / ".vercelignore").read_text(encoding="utf-8")
-        self.assertIn("store/", ignore)
-        self.assertIn("tests/", ignore)
+            self.assertIn(excluded, ignore)
 
     def test_runtime_requirements_exclude_heavy_pipeline_deps(self):
         runtime = (ROOT / "requirements.txt").read_text(encoding="utf-8").lower()
