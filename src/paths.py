@@ -14,7 +14,9 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 _READY_NAMES = ("insights.json", "pulse.md", "explainer.md", "link_checks.json")
-_API_READY_NAMES = _READY_NAMES + (
+# API serves JSON preview/manifest/validation; markdown artifacts are optional.
+_API_READY_NAMES = (
+    "insights.json",
     "preview.json",
     "manifest.json",
     "validation_result.json",
